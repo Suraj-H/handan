@@ -1,0 +1,14 @@
+interface:
+  display_name: Tit for Tat
+  short_description: Decide when to cooperate, set limits, or rebuild trust
+  default_prompt: Use $tit-for-tat to choose my next move, draft a reply, and show
+    what would change the decision.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

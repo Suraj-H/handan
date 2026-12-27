@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bayes’ Theorem"
+  short_description: "Weigh new evidence and decide what to check next"
+  default_prompt: "Use $bayes-theorem to update my estimate, check for double counting, and identify what would change my decision."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"

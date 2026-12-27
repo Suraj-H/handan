@@ -1,0 +1,14 @@
+interface:
+  display_name: First Principles
+  short_description: Challenge assumptions and test the simplest solution
+  default_prompt: Use $first-principles to challenge my plan, find a simpler way to
+    reach the goal, and show what evidence would change your recommendation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

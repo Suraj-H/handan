@@ -1,0 +1,14 @@
+interface:
+  display_name: Chesterton’s Fence
+  short_description: Check what could break before removing a rule or step
+  default_prompt: Use $chestertons-fence to check what this change would break and
+    recommend the simplest safe option.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

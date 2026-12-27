@@ -1,0 +1,31 @@
+name: Skill problem
+description: A skill gave a bad answer, did not load, or loaded when it should not.
+labels: [skill-problem]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: bayes-theorem
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Agent, model and skill version
+      placeholder: Claude Code 2.1, Opus, handan 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Your prompt
+      description: Paste the exact prompt. Remove private data first.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true

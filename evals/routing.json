@@ -1,0 +1,130 @@
+[
+  {
+    "skill": "bayes-theorem",
+    "prompt": "Our fraud rule flagged this order. The rule catches most fraud but it also flags loads of good orders. How worried should I be?"
+  },
+  {
+    "skill": "bayes-theorem",
+    "prompt": "I thought there was a 30% chance we ship by March. The vendor just slipped a week. What should my number be now?"
+  },
+  {
+    "skill": "bayes-theorem",
+    "prompt": "Two people told me the client is unhappy, but I think both heard it from the same person. Does the second one count?"
+  },
+  {
+    "skill": "bayes-theorem",
+    "prompt": "A candidate aced our take-home test. How much should that change our view that they will do well here?"
+  },
+  {
+    "skill": "chestertons-fence",
+    "prompt": "There is a weird 300 ms sleep in the payment code from 2021. Can I delete it?"
+  },
+  {
+    "skill": "chestertons-fence",
+    "prompt": "I want to drop the weekly approval meeting. What could go wrong?"
+  },
+  {
+    "skill": "chestertons-fence",
+    "prompt": "This PR removes a duplicate check that looks unused. Is it safe to merge?"
+  },
+  {
+    "skill": "chestertons-fence",
+    "prompt": "We are moving off the old cron job. What does it do that nobody wrote down?"
+  },
+  {
+    "skill": "chestertons-fence",
+    "prompt": "Nobody remembers why this database index exists. Can I drop it?"
+  },
+  {
+    "skill": "first-principles",
+    "prompt": "Everyone says we need Kafka for this. Do we?"
+  },
+  {
+    "skill": "first-principles",
+    "prompt": "Our reports take 24 seconds and the team wants to rewrite the renderer. Is that even the right thing to fix?"
+  },
+  {
+    "skill": "first-principles",
+    "prompt": "Should we build our own ticketing tool or keep paying for the one we have?"
+  },
+  {
+    "skill": "first-principles",
+    "prompt": "The same outage has happened three months in a row and each fix has not stuck. Help me find what is really causing it."
+  },
+  {
+    "skill": "learning-through-play",
+    "prompt": "I want to understand race conditions by messing around with one, not by reading about it."
+  },
+  {
+    "skill": "learning-through-play",
+    "prompt": "Plan a 20 minute hands-on session so my team can feel why averages mislead."
+  },
+  {
+    "skill": "learning-through-play",
+    "prompt": "I am stuck on binary numbers. Can we make up our own number system instead?"
+  },
+  {
+    "skill": "learning-through-play",
+    "prompt": "Let me play with how a recommendation algorithm works, one step at a time."
+  },
+  {
+    "skill": "reciprocity",
+    "prompt": "A vendor sent me concert tickets while we are choosing between bids. What do I do?"
+  },
+  {
+    "skill": "reciprocity",
+    "prompt": "I want to ask a senior engineer I barely know for an hour of their time. How do I make it worth it for them?"
+  },
+  {
+    "skill": "reciprocity",
+    "prompt": "We give a free audit and then nobody buys. Should we keep doing it?"
+  },
+  {
+    "skill": "reciprocity",
+    "prompt": "My neighbour keeps doing me favours and I feel like I owe them. How do I handle it?"
+  },
+  {
+    "skill": "tit-for-tat",
+    "prompt": "The agency missed the deadline twice and has now delivered. Do I give them the next project?"
+  },
+  {
+    "skill": "tit-for-tat",
+    "prompt": "Backend will not look at it until we send a repro, and we cannot build a repro without their logs. We are stuck."
+  },
+  {
+    "skill": "tit-for-tat",
+    "prompt": "A client asks for one more exception to our payment terms. They have had two already."
+  },
+  {
+    "skill": "tit-for-tat",
+    "prompt": "My co-founder and I have both been dragging our feet on what we promised each other. How do we reset?"
+  },
+  {
+    "skill": null,
+    "prompt": "Rename the variable usr to user in this file."
+  },
+  {
+    "skill": null,
+    "prompt": "What is the capital of Karnataka?"
+  },
+  {
+    "skill": null,
+    "prompt": "Write a cold sales email for our language app."
+  },
+  {
+    "skill": null,
+    "prompt": "My unit test fails with 'undefined is not a function'. Fix it."
+  },
+  {
+    "skill": null,
+    "prompt": "Convert 18% of 4,500 rupees."
+  },
+  {
+    "skill": null,
+    "prompt": "Explain how TCP handshakes work."
+  },
+  {
+    "skill": null,
+    "prompt": "Which index should I add to make this query faster?"
+  }
+]

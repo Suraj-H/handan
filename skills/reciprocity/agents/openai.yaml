@@ -1,0 +1,14 @@
+interface:
+  display_name: Reciprocity
+  short_description: Make fair requests and know when to set a limit
+  default_prompt: Use $reciprocity to decide what to offer, what to ask for, and when
+    to stop. Draft the message I can send.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

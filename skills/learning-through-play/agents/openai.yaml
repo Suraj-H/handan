@@ -1,0 +1,14 @@
+interface:
+  display_name: Learning Through Play
+  short_description: Explore ideas with small experiments you can steer
+  default_prompt: Use $learning-through-play to let me experiment with a race condition
+    in a booking system, one move at a time.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

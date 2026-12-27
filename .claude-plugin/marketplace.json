@@ -1,0 +1,12 @@
+{
+  "name": "handan",
+  "description": "Agent skills for better decisions.",
+  "owner": { "name": "Suraj-H" },
+  "plugins": [
+    {
+      "name": "handan",
+      "source": "./",
+      "description": "Agent skills for better decisions: bayes-theorem, chestertons-fence, first-principles, learning-through-play, tit-for-tat and reciprocity."
+    }
+  ]
+}
