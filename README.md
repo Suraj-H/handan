@@ -37,8 +37,6 @@ You do not have to name a skill. Ask your question, and the agent loads the skil
 | [tit-for-tat](skills/tit-for-tat/SKILL.md) | Someone broke an agreement, came back after a mistake, or waits for you while you wait for them | "The agency missed the deadline twice and has now delivered. Do I give them the next project?" |
 | [reciprocity](skills/reciprocity/SKILL.md) | You want to offer, ask for, accept or refuse something, and keep it fair | "We give a free audit and then nobody buys. Should we keep doing it?" |
 
-chestertons-fence works for code, indexes, caches, validation, approval steps, meetings and habits. It ends with one decision: remove, simplify, replace, keep or investigate.
-
 first-principles and chestertons-fence work well together. Use first-principles to find what the goal needs. Use chestertons-fence before you remove what is there now.
 
 reciprocity and tit-for-tat are close. Use reciprocity to make or answer an offer. Use tit-for-tat when an agreement is broken or repaired.
@@ -104,13 +102,6 @@ You play first. The agent explains only when that is useful.
 - Not in this form. The reviews brought in ₹15,000 and cost ₹24,000 of your time.
 - You need 5 clients from 20 reviews, or about 37 minutes for each review. Try a shorter one, with a limit.
 - Do not ask for a call in return, because you promised a free review. Offer the call as a next step that they can ignore.
-
-## What bayes-theorem does
-
-- It starts from how often the thing happens, not from 50%.
-- It counts two reports from the same source once.
-- It asks for a missing number, and does not invent one.
-- It names the smallest check that could change your decision.
 
 ## Tests
 
