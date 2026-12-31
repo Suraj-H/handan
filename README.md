@@ -8,6 +8,7 @@
 - **learning-through-play** asks: what happens if I change this?
 - **tit-for-tat** asks: how should I respond to what they did?
 - **reciprocity** asks: what can I offer or ask that is good for both sides?
+- **ooda-loop** asks: what should I do now, and when should I change course?
 
 New skills come one at a time, after each one passes its tests.
 
@@ -36,10 +37,13 @@ You do not have to name a skill. Ask your question, and the agent loads the skil
 | [learning-through-play](skills/learning-through-play/SKILL.md) | You want to learn by trying things, or to prepare a hands-on session for others | "I want to understand race conditions by messing around with one, not by reading about it." |
 | [tit-for-tat](skills/tit-for-tat/SKILL.md) | Someone broke an agreement, came back after a mistake, or waits for you while you wait for them | "The agency missed the deadline twice and has now delivered. Do I give them the next project?" |
 | [reciprocity](skills/reciprocity/SKILL.md) | You want to offer, ask for, accept or refuse something, and keep it fair | "We give a free audit and then nobody buys. Should we keep doing it?" |
+| [ooda-loop](skills/ooda-loop/SKILL.md) | The situation changes while you decide, or your last move did not work | "We rolled the release back ten minutes ago and checkout is still slow. What now?" |
 
 first-principles and chestertons-fence work well together. Use first-principles to find what the goal needs. Use chestertons-fence before you remove what is there now.
 
 reciprocity and tit-for-tat are close. Use reciprocity to make or answer an offer. Use tit-for-tat when an agreement is broken or repaired.
+
+ooda-loop and bayes-theorem are close too. Use ooda-loop to choose the next move and the time to check it. Use bayes-theorem to work out how likely something is.
 
 ## Example: bayes-theorem
 
@@ -102,6 +106,16 @@ You play first. The agent explains only when that is useful.
 - Not in this form. The reviews brought in ₹15,000 and cost ₹24,000 of your time.
 - You need 5 clients from 20 reviews, or about 37 minutes for each review. Try a shorter one, with a limit.
 - Do not ask for a call in return, because you promised a free review. Offer the call as a next step that they can ignore.
+
+## Example: ooda-loop
+
+**You ask:** "Our new login page went live at 11:00, and logins began to fail. We switched it off at 11:20. The failures only fell from 14% to 8%, so the team says that the page was half of the problem. They want to undo yesterday's library update too. That takes 40 minutes and logs everyone out. The app is at 2%, which is normal. The website is still at 14%, and it keeps the on/off setting for 60 minutes, unless we clear its cache. Clearing takes 2 minutes and is safe. Should we do it?"
+
+**The agent answers, in short:**
+
+- Not now. The 8% is an average: the app is back to normal, and the website has not changed at all.
+- The website probably still shows the new page. Clear its cache first, and make sure that the old page is back.
+- Count again at 11:45. If about 2% fail, leave the library alone. If it is still near 14% with the old page, look at the library next.
 
 ## Tests
 

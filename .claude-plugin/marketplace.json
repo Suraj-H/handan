@@ -6,7 +6,7 @@
     {
       "name": "handan",
       "source": "./",
-      "description": "Agent skills for better decisions: bayes-theorem, chestertons-fence, first-principles, learning-through-play, tit-for-tat and reciprocity."
+      "description": "Agent skills for better decisions: bayes-theorem, chestertons-fence, first-principles, learning-through-play, tit-for-tat, reciprocity and ooda-loop."
     }
   ]
 }

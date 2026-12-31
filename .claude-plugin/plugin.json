@@ -1,11 +1,11 @@
 {
   "name": "handan",
   "displayName": "Handan",
-  "version": "0.6.2",
-  "description": "Agent skills for better decisions. bayes-theorem updates a forecast when new evidence arrives. chestertons-fence checks what could break before you remove something. first-principles finds what a goal really needs and the simplest way to reach it. learning-through-play turns a topic into a small experiment that you can change. tit-for-tat chooses the next step after a broken or repaired agreement. reciprocity designs fair offers and requests.",
+  "version": "0.7.0",
+  "description": "Agent skills for better decisions. bayes-theorem updates a forecast when new evidence arrives. chestertons-fence checks what could break before you remove something. first-principles finds what a goal really needs and the simplest way to reach it. learning-through-play turns a topic into a small experiment that you can change. tit-for-tat chooses the next step after a broken or repaired agreement. reciprocity designs fair offers and requests. ooda-loop chooses the next move in a changing situation and says when to change course.",
   "author": { "name": "Suraj-H" },
   "homepage": "https://github.com/Suraj-H/handan",
   "repository": "https://github.com/Suraj-H/handan",
   "license": "MIT",
-  "keywords": ["skills", "decisions", "reasoning", "bayes", "forecasting", "code-review", "refactoring", "first-principles", "architecture", "learning", "teaching", "negotiation", "game-theory"]
+  "keywords": ["skills", "decisions", "reasoning", "bayes", "forecasting", "code-review", "refactoring", "first-principles", "architecture", "learning", "teaching", "negotiation", "game-theory", "incident-response", "ooda-loop"]
 }

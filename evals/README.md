@@ -2,9 +2,9 @@
 
 ## 1. Does the skill load when it must?
 
-`routing.json` has 32 prompts: 4 for bayes-theorem, 5 for chestertons-fence, 4 for first-principles, 4 for learning-through-play, 4 for tit-for-tat, 4 for reciprocity, and 7 that must load no skill.
+`routing.json` has 37 prompts: 4 for bayes-theorem, 5 for chestertons-fence, 4 for first-principles, 4 for learning-through-play, 4 for tit-for-tat, 4 for reciprocity, 4 for ooda-loop, and 8 that must load no skill.
 
-Test of version 0.6.0, 27 December 2026. A Claude model saw only the skill names and descriptions, then chose a skill or none for each prompt. We fixed the labels before the test.
+Test of version 0.7.0, 31 December 2026. A Claude model saw only the skill names and descriptions, then chose a skill or none for each prompt. We fixed the labels before the test.
 
 | Prompts | Correct in each of 2 runs |
 | --- | --- |
@@ -14,9 +14,10 @@ Test of version 0.6.0, 27 December 2026. A Claude model saw only the skill names
 | 4 for learning-through-play | 4 of 4 |
 | 4 for tit-for-tat | 4 of 4 |
 | 4 for reciprocity | 4 of 4 |
-| 7 for no skill | 7 of 7 |
+| 4 for ooda-loop | 4 of 4 |
+| 8 for no skill | 8 of 8 |
 
-In versions 0.3.0 to 0.5.0, "We give a free audit and then nobody buys. Should we keep doing it?" loaded first-principles. Now it loads reciprocity, as planned.
+In versions 0.3.0 to 0.5.0, "We give a free audit and then nobody buys. Should we keep doing it?" loaded first-principles. Since 0.6.0 it loads reciprocity, as planned.
 
 The second run had the skills and the prompts in a different order. The test makes the model choose. In real use a model can also skip the skill and answer directly, so expect lower numbers.
 

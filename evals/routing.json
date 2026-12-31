@@ -100,6 +100,22 @@
     "prompt": "My co-founder and I have both been dragging our feet on what we promised each other. How do we reset?"
   },
   {
+    "skill": "ooda-loop",
+    "prompt": "We rolled the release back ten minutes ago and checkout is still slow. What now?"
+  },
+  {
+    "skill": "ooda-loop",
+    "prompt": "A competitor halved its price this morning and two customers have already asked about it. What do we do this week?"
+  },
+  {
+    "skill": "ooda-loop",
+    "prompt": "The forecast keeps changing and the tent shop needs an answer by Friday noon. Can we afford to wait?"
+  },
+  {
+    "skill": "ooda-loop",
+    "prompt": "We have compared the same three email tools for two months and the same one keeps winning. How do we stop going round in circles?"
+  },
+  {
     "skill": null,
     "prompt": "Rename the variable usr to user in this file."
   },
@@ -126,5 +142,9 @@
   {
     "skill": null,
     "prompt": "Which index should I add to make this query faster?"
+  },
+  {
+    "skill": null,
+    "prompt": "The deploy is finished and every check is green. Write the release note."
   }
 ]

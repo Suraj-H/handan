@@ -1,0 +1,14 @@
+interface:
+  display_name: OODA Loop
+  short_description: Choose what to do now and when to change course
+  default_prompt: Use $ooda-loop to decide what to do now, what to check next, and
+    which result would change the plan.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
