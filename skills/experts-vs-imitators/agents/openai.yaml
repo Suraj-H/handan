@@ -1,0 +1,14 @@
+interface:
+  display_name: Experts vs. Imitators
+  short_description: Check expertise with evidence and practical questions
+  default_prompt: Use $experts-vs-imitators to check what this example proves and
+    give me the one follow-up question that would tell me the most.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

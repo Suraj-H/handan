@@ -9,6 +9,7 @@
 - **tit-for-tat** asks: how should I respond to what they did?
 - **reciprocity** asks: what can I offer or ask that is good for both sides?
 - **ooda-loop** asks: what should I do now, and when should I change course?
+- **experts-vs-imitators** asks: what have they really shown, and what is only a good explanation?
 
 New skills come one at a time, after each one passes its tests.
 
@@ -38,12 +39,15 @@ You do not have to name a skill. Ask your question, and the agent loads the skil
 | [tit-for-tat](skills/tit-for-tat/SKILL.md) | Someone broke an agreement, came back after a mistake, or waits for you while you wait for them | "The agency missed the deadline twice and has now delivered. Do I give them the next project?" |
 | [reciprocity](skills/reciprocity/SKILL.md) | You want to offer, ask for, accept or refuse something, and keep it fair | "We give a free audit and then nobody buys. Should we keep doing it?" |
 | [ooda-loop](skills/ooda-loop/SKILL.md) | The situation changes while you decide, or your last move did not work | "We rolled the release back ten minutes ago and checkout is still slow. What now?" |
+| [experts-vs-imitators](skills/experts-vs-imitators/SKILL.md) | You must decide how far to rely on a person, a claim or an AI answer, or you want to test yourself | "This SEO consultant sounds very convincing. What can I ask to find out if they have really done this work?" |
 
 first-principles and chestertons-fence work well together. Use first-principles to find what the goal needs. Use chestertons-fence before you remove what is there now.
 
 reciprocity and tit-for-tat are close. Use reciprocity to make or answer an offer. Use tit-for-tat when an agreement is broken or repaired.
 
 ooda-loop and bayes-theorem are close too. Use ooda-loop to choose the next move and the time to check it. Use bayes-theorem to work out how likely something is.
+
+experts-vs-imitators and bayes-theorem work well together. Use experts-vs-imitators to check what a person or a source has really shown. Use bayes-theorem to work out how much that should change a number.
 
 ## Example: bayes-theorem
 
@@ -116,6 +120,16 @@ You play first. The agent explains only when that is useful.
 - Not now. The 8% is an average: the app is back to normal, and the website has not changed at all.
 - The website probably still shows the new page. Clear its cache first, and make sure that the old page is back.
 - Count again at 11:45. If about 2% fail, leave the library alone. If it is still near 14% with the old page, look at the library next.
+
+## Example: experts-vs-imitators
+
+**You ask:** "We need one person to rebuild our checkout alone. Meera explains everything clearly. Her case study shows 40 buyers from 2,000 visitors in March and 90 from 3,000 in April, so sales conversion went up by 50%. The shop also cut its prices by 20% on 1 April, and its own developers built the pages while she reviewed them. Karan was hard to follow. His log shows a test with random visitors: 400 of 20,000 bought with the old checkout, and 460 of 20,000 with the new one. His name is on the code. My partner wants Meera. Is my partner right?"
+
+**The agent answers, in short:**
+
+- Not on this evidence. The 50% is correct, but the price cut can explain some or all of it. Meera has shown that she can explain and review. Nothing here shows that she can build a checkout.
+- Karan's 15% is smaller, but both checkouts ran at the same time, and his name is on the code. A bad talk does not cancel that.
+- Ask Karan's shop which parts he built himself. Then pay him for one small task, such as a failed payment, before you give him the full job.
 
 ## Tests
 

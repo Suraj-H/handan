@@ -2,9 +2,9 @@
 
 ## 1. Does the skill load when it must?
 
-`routing.json` has 37 prompts: 4 for bayes-theorem, 5 for chestertons-fence, 4 for first-principles, 4 for learning-through-play, 4 for tit-for-tat, 4 for reciprocity, 4 for ooda-loop, and 8 that must load no skill.
+`routing.json` has 42 prompts: 4 for bayes-theorem, 5 for chestertons-fence, 4 for first-principles, 4 for learning-through-play, 4 for tit-for-tat, 4 for reciprocity, 4 for ooda-loop, 4 for experts-vs-imitators, and 9 that must load no skill.
 
-Test of version 0.7.0, 31 December 2026. A Claude model saw only the skill names and descriptions, then chose a skill or none for each prompt. We fixed the labels before the test.
+Test of version 0.8.0, 31 December 2026. A Claude model saw only the skill names and descriptions, then chose a skill or none for each prompt. We fixed the labels before the test.
 
 | Prompts | Correct in each of 2 runs |
 | --- | --- |
@@ -15,7 +15,8 @@ Test of version 0.7.0, 31 December 2026. A Claude model saw only the skill names
 | 4 for tit-for-tat | 4 of 4 |
 | 4 for reciprocity | 4 of 4 |
 | 4 for ooda-loop | 4 of 4 |
-| 8 for no skill | 8 of 8 |
+| 4 for experts-vs-imitators | 4 of 4 |
+| 9 for no skill | 9 of 9 |
 
 In versions 0.3.0 to 0.5.0, "We give a free audit and then nobody buys. Should we keep doing it?" loaded first-principles. Since 0.6.0 it loads reciprocity, as planned.
 

@@ -116,6 +116,22 @@
     "prompt": "We have compared the same three email tools for two months and the same one keeps winning. How do we stop going round in circles?"
   },
   {
+    "skill": "experts-vs-imitators",
+    "prompt": "This SEO consultant sounds very convincing. What can I ask to find out if they have really done this work?"
+  },
+  {
+    "skill": "experts-vs-imitators",
+    "prompt": "Here are a candidate's answers from our backend interview. Do they show real experience, or only good reading?"
+  },
+  {
+    "skill": "experts-vs-imitators",
+    "prompt": "Two senior engineers give us opposite advice about splitting our database. Whose advice should we trust for our case?"
+  },
+  {
+    "skill": "experts-vs-imitators",
+    "prompt": "I think I understand database indexes. Ask me one question at a time and show me where my knowledge stops."
+  },
+  {
     "skill": null,
     "prompt": "Rename the variable usr to user in this file."
   },
@@ -146,5 +162,9 @@
   {
     "skill": null,
     "prompt": "The deploy is finished and every check is green. Write the release note."
+  },
+  {
+    "skill": null,
+    "prompt": "I have a job interview on Tuesday. Help me write a short answer to 'Tell me about yourself'."
   }
 ]
